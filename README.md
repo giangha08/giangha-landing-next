@@ -2,6 +2,8 @@
 
 A modern, beautiful landing page for giangha.net built with Next.js 14 and Tailwind CSS.
 
+![Landing Page Screenshot](public/screenshot.png)
+
 ## Features
 
 - Responsive design with mobile-first approach
